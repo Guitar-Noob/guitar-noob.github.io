@@ -32,3 +32,9 @@ if (picker) {
     }
   });
 }
+const copy = document.querySelector("#copy-digest");
+if (copy) copy.addEventListener("click", async () => {
+ const status = document.querySelector("#copy-result");
+ try { await navigator.clipboard.writeText(document.querySelector("#digest").textContent.trim()); status.textContent = "Контрольная сумма скопирована."; }
+ catch { status.textContent = "Выдели и скопируй контрольную сумму вручную."; }
+});
