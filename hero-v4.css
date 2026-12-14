@@ -1,0 +1,6 @@
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);align-items:center;gap:.5rem;min-height:0;padding:clamp(1rem,2vw,1.6rem);overflow:hidden}
+.hero::after{display:none}
+.hero .hero-copy{grid-column:1;grid-row:1;min-width:0;width:auto;padding:clamp(.25rem,2vw,1.35rem);z-index:auto}
+.hero .guitar{grid-column:2;grid-row:1;position:static;align-self:center;justify-self:center;width:100%;max-width:610px;min-width:0;max-height:none;height:auto;transform:none;margin:0;opacity:1;object-fit:contain}
+.hero h1{font-size:clamp(2.1rem,5.7vw,4.3rem);overflow-wrap:anywhere}
+@media(max-width:720px){.hero{grid-template-columns:minmax(0,1fr);gap:0}.hero .hero-copy{grid-column:1;grid-row:1;padding:.2rem .25rem 0}.hero .guitar{grid-column:1;grid-row:2;max-width:400px;width:100%;margin:0}.hero h1{font-size:clamp(2.1rem,8vw,3.4rem)}}
