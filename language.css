@@ -1,0 +1,5 @@
+.language{margin-inline-start:auto;gap:.15rem;border:1px solid var(--line);padding:.2rem;border-radius:.55rem;flex-wrap:nowrap}
+.language a{display:grid;place-items:center;min-width:2.35rem;min-height:2.4rem;padding:.1rem .38rem;border-radius:.32rem;font-size:.84rem}
+.language a[aria-current=true]{background:var(--brown);color:var(--text)}
+.language a:hover{color:var(--link)}
+@media(max-width:660px){header>nav:not(.language){order:3;width:100%;gap:.45rem .85rem}}
