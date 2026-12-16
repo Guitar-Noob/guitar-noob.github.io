@@ -86,3 +86,4 @@ footer .wrap{flex-direction:column;align-items:start;gap:16px}
 .github{display:none}.bar{font-size:14px}.brand{font-size:18px}.hero .actions{gap:14px}.link{font-size:14px;gap:4px}
 .button{font-size:14px;gap:7px;padding:14px 12px}.meta{font-size:12px}.hero p{max-width:none}
 }
+@media(max-width:480px){.hero small{font-size:12px;letter-spacing:1px;text-wrap:balance}.hero small:before{width:18px}}
