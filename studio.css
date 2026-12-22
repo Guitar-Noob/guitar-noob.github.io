@@ -87,3 +87,9 @@ footer .wrap{flex-direction:column;align-items:start;gap:16px}
 .button{font-size:14px;gap:7px;padding:14px 12px}.meta{font-size:12px}.hero p{max-width:none}
 }
 @media(max-width:480px){.hero small{font-size:12px;letter-spacing:1px;text-wrap:balance}.hero small:before{width:18px}}
+
+.button.alt{background:transparent;color:var(--cream);box-shadow:inset 0 0 0 1px #ff896d}
+.button.alt:hover,.meta a:hover{color:var(--red)}
+.meta a{margin-top:10px;color:var(--cream)}
+code+.link{margin-top:14px}
+@media(max-width:540px){.hero .actions{gap:10px}.hero .button{padding:12px;font-size:14px}.hero .alt svg{display:none}}
